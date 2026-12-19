@@ -31,7 +31,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/otnc/is-package-latest.git"
+    "url": "git+https://github.com/betterlib/is-package-latest.git"
   },
   "keywords": [
     "update",
@@ -42,9 +42,9 @@
   "author": "otoneko.",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/otnc/is-package-latest/issues"
+    "url": "https://github.com/betterlib/is-package-latest/issues"
   },
-  "homepage": "https://github.com/otnc/is-package-latest#readme",
+  "homepage": "https://github.com/betterlib/is-package-latest#readme",
   "dependencies": {
     "ofetch": "^1.5.1",
     "semver": "^7.7.4"
